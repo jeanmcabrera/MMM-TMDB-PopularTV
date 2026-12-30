@@ -1,0 +1,6 @@
+{
+  "name": "mmm-tmdb-popular-tv",
+  "version": "1.0.0",
+  "description": "MagicMirror² module - Popular TV shows from TMDB (tv/popular)",
+  "main": "MMM-TMDB-PopularTV.js"
+}
